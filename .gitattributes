@@ -1,1 +1,2 @@
-data/*.csv linguist-detectable=false
+*.csv linguist-detectable=false
+*.sql linguist-detectable=false
