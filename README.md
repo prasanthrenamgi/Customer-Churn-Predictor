@@ -24,7 +24,7 @@ predict-customer-churn/
 ## ⚙️ Installation
 Clone this repository and install dependencies:
 ```bash
-git clone https://github.com/CharanSivuku/Customer-Churn-Predictor.git
+git clone https://github.com/prasanthrenamgi/Customer-Churn-Predictor.git
 cd Customer-Churn-Predictor
 pip install -r requirements.txt
 ```
